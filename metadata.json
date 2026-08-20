@@ -1,0 +1,7 @@
+{
+  "name": "Molecules3D - Molecular 3D Lab",
+  "description": "Interactive 3D molecular visualization, editable chemical formula table with real-time formatted text notation, text-to-3D VSEPR/PubChem generation, AR virtual laboratory, real-time collaboration, and industrial 3D model export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
